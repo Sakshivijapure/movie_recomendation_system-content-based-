@@ -1,0 +1,2 @@
+# Ignore generated model files
+data/processed/*.pkl
